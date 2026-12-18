@@ -4,7 +4,7 @@ import mysql.connector
 app = Flask(__name__)
 
 conexion = mysql.connector.connect(
-    host="mysql_secundario",
+    host="mysql_secundaria",
     user="root",
     password="root",
     database="informacion"
